@@ -48,6 +48,10 @@ const en = {
   projects: {
     viewProject: "View Project",
     viewDesign: "View Design",
+    reactPortfolio: {
+      description:
+        "My current portfolio website, built with React and TypeScript. Features a responsive layout and support for both English and Indonesian.",
+    },
     firstPortfolio: {
       description:
         "The first portfolio website I ever made, built with only basic HTML, CSS, and JavaScript.",

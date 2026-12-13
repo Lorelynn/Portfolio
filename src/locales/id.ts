@@ -50,6 +50,10 @@ const id: typeof en = {
   projects: {
     viewProject: "Lihat Proyek",
     viewDesign: "Lihat Desain",
+    reactPortfolio: {
+      description:
+        "Website portofolio saya saat ini, dibangun dengan React dan TypeScript. Dilengkapi tampilan responsif dan dukungan dua bahasa, Inggris dan Indonesia.",
+    },
     firstPortfolio: {
       description:
         "Website portofolio pertama yang saya buat, hanya menggunakan HTML, CSS, dan JavaScript dasar.",
