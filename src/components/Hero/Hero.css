@@ -1,0 +1,26 @@
+@reference "../../styles/global.css";
+
+.hero {
+  @apply relative flex h-screen items-center justify-center bg-primary-gradient text-center text-white;
+}
+
+.hero::before {
+  @apply pointer-events-none absolute inset-0 animate-float content-[''];
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 20"><defs><radialGradient id="a" cx="50%" cy="40%"><stop offset="0%" stop-color="%23ffffff" stop-opacity="0.1"/><stop offset="100%" stop-color="%23ffffff" stop-opacity="0"/></radialGradient></defs><circle cx="50" cy="10" r="10" fill="url(%23a)"/></svg>');
+}
+
+.hero-content {
+  @apply relative z-1 max-w-[800px] px-4;
+}
+
+.hero-title {
+  @apply mb-4 min-h-[1.2em] animate-slide-in-up text-[3.5rem] leading-[1.2] tablet:text-[2.5rem] phone:text-[2rem];
+}
+
+.hero-subtitle {
+  @apply mb-8 animate-[slide-in-up_1s_ease_0.2s_both] text-[1.5rem] opacity-90 tablet:text-[1.2rem] phone:text-[1rem];
+}
+
+.hero .hero-cta {
+  @apply animate-[slide-in-up_1s_ease_0.4s_both];
+}

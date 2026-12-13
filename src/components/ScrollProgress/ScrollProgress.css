@@ -1,0 +1,5 @@
+@reference "../../styles/global.css";
+
+.scroll-progress {
+  @apply fixed top-0 left-0 z-1001 h-[3px] bg-progress-gradient transition-[width] duration-250 ease-[ease-out];
+}

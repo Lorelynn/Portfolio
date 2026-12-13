@@ -1,0 +1,14 @@
+@reference "../../styles/global.css";
+
+.timeline-header {
+  @apply mb-4 flex items-center gap-4;
+}
+
+.timeline-header-icon {
+  @apply relative grid size-11 shrink-0 place-items-center text-white [&_svg]:relative [&_svg]:size-5;
+  @apply before:absolute before:inset-1.5 before:rotate-45 before:rounded-md before:bg-primary-gradient before:content-[''];
+}
+
+.timeline-header-title {
+  @apply text-[1.5rem] text-neutral-800;
+}

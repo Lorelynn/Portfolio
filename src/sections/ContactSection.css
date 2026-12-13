@@ -1,0 +1,5 @@
+@reference "../styles/global.css";
+
+.contact-list {
+  @apply mx-auto flex w-full max-w-[600px] flex-col gap-8 tablet:gap-6;
+}

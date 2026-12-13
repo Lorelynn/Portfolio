@@ -1,0 +1,8 @@
+@reference "../../styles/global.css";
+
+.timeline {
+  --timeline-line-x: 22px;
+  --timeline-offset: 2.25rem;
+  @apply relative pl-(--timeline-offset);
+  @apply before:absolute before:top-0 before:bottom-0 before:left-[calc(var(--timeline-line-x)_-_1px)] before:w-0.5 before:bg-sage-400 before:content-[''];
+}

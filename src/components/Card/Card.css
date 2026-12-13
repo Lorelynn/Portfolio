@@ -1,0 +1,23 @@
+@reference "../../styles/global.css";
+
+.card {
+  @apply rounded-[15px] bg-white shadow-card;
+}
+
+.card.fade-in {
+  transition:
+    opacity 0.6s ease,
+    translate 0.6s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.card-lift-md:hover {
+  @apply shadow-card-hover;
+  transform: translateY(-10px) scale(1.02);
+}
+
+.card-lift-sm:hover {
+  @apply shadow-card-hover;
+  transform: translateY(-5px);
+}

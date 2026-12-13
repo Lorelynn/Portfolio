@@ -1,0 +1,17 @@
+@reference "../../styles/global.css";
+
+.timeline-item {
+  @apply relative grid grid-cols-[8.5rem_1fr] gap-4 pb-7 last:pb-0 tablet:grid-cols-1 tablet:gap-1;
+}
+
+.timeline-item-marker {
+  @apply absolute top-[0.45rem] left-[calc(var(--timeline-line-x)_-_var(--timeline-offset)_-_5px)] size-2.5 rotate-45 bg-navy-900;
+}
+
+.timeline-item-period {
+  @apply pt-[0.2rem] text-[0.85rem] leading-[1.4] font-bold text-neutral-800;
+}
+
+.timeline-item-highlights {
+  @apply mt-2 pl-5 text-[0.95rem] text-neutral-600 [&_li+li]:mt-[0.15rem];
+}

@@ -1,0 +1,5 @@
+@reference "../styles/global.css";
+
+.journey {
+  @apply mx-auto flex max-w-[800px] flex-col gap-12;
+}

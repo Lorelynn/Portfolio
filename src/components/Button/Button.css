@@ -1,0 +1,50 @@
+@reference "../../styles/global.css";
+
+.btn {
+  @apply inline-flex cursor-pointer items-center justify-center gap-2 border-2 border-transparent font-[family-name:inherit] text-[1rem] leading-[1.2] font-medium no-underline transition-all;
+  @apply focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-sage-400;
+}
+
+.btn-md {
+  @apply px-6 py-[0.7rem];
+}
+
+.btn-lg {
+  @apply px-8 py-4 tablet:px-6 tablet:py-[0.8rem] tablet:text-[0.9rem];
+}
+
+.btn-rounded {
+  @apply rounded-lg;
+}
+
+.btn-pill {
+  @apply rounded-full;
+}
+
+.btn-full {
+  @apply w-full;
+}
+
+.btn-primary {
+  @apply bg-primary-gradient text-white;
+}
+
+.btn-primary:hover:not(.btn-disabled) {
+  @apply -translate-y-0.5 bg-primary-gradient-hover shadow-[0_5px_15px_rgba(0,0,0,0.2)];
+}
+
+.btn-secondary {
+  @apply border-white bg-white/20 text-white;
+}
+
+.btn-secondary:hover:not(.btn-disabled) {
+  @apply -translate-y-[3px] bg-white text-navy-900 shadow-[0_10px_25px_rgba(0,0,0,0.2)];
+}
+
+.btn-disabled {
+  @apply pointer-events-none cursor-not-allowed opacity-50;
+}
+
+.btn-icon {
+  @apply inline-flex items-center [&_svg]:size-[1.1em];
+}

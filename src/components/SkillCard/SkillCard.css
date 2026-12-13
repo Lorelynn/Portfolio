@@ -1,0 +1,21 @@
+@reference "../../styles/global.css";
+
+.skill-card {
+  @apply p-8 text-center tablet:p-6 phone:p-4;
+}
+
+.skill-card .skill-card-icon {
+  @apply mx-auto mb-6 flex;
+}
+
+.skill-card-title {
+  @apply mb-2 text-[1.3rem] text-neutral-800;
+}
+
+.skill-card-tools {
+  @apply mb-3 text-[0.95rem] font-bold text-slate-500;
+}
+
+.skill-card-description {
+  @apply text-[0.95rem] leading-[1.6] text-neutral-600;
+}

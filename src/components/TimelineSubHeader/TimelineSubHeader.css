@@ -1,0 +1,9 @@
+@reference "../../styles/global.css";
+
+.timeline-sub-header-title {
+  @apply text-[1.15rem] leading-[1.4] text-neutral-800;
+}
+
+.timeline-sub-header-desc {
+  @apply text-[0.95rem] text-neutral-600 italic;
+}

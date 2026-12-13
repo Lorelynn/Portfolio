@@ -1,0 +1,15 @@
+export { default as ArrowRight } from './ArrowRight';
+export { default as BurgerMenu } from './BurgerMenu';
+export { default as Briefcase } from './Briefcase';
+export { default as Close } from './Close';
+export { default as Code } from './Code';
+export { default as ExternalLink } from './ExternalLink';
+export { default as Film } from './Film';
+export { default as Globe } from './Globe';
+export { default as GraduationCap } from './GraduationCap';
+export { default as Location } from './Location';
+export { default as Mail } from './Mail';
+export { default as PenTool } from './PenTool';
+export { default as Phone } from './Phone';
+export { default as Profile } from './Profile';
+export { default as Smartphone } from './Smartphone';

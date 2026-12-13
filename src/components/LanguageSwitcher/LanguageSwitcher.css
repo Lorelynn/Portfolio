@@ -1,0 +1,18 @@
+@reference "../../styles/global.css";
+
+.language-switcher {
+  @apply inline-flex overflow-hidden rounded-2xl border border-white/60;
+}
+
+.language-switcher-option {
+  @apply cursor-pointer border-none bg-transparent px-3 py-1 font-[family-name:inherit] text-[0.85rem] leading-[inherit] font-semibold text-white transition-colors;
+  @apply focus-visible:-outline-offset-2 focus-visible:outline-2 focus-visible:outline-white;
+}
+
+.language-switcher-option:not(.language-switcher-option-active):hover {
+  @apply bg-white/20;
+}
+
+.language-switcher-option-active {
+  @apply bg-white text-navy-900;
+}

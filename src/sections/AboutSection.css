@@ -1,0 +1,24 @@
+@reference "../styles/global.css";
+
+.about {
+  @apply flex items-center gap-8 tablet:flex-col tablet:gap-6 tablet:text-center;
+}
+
+.about-photo {
+  @apply flex-1 text-center;
+  @apply [&_img]:mx-auto [&_img]:w-4/5 [&_img]:max-w-[300px] [&_img]:rounded-[15px] [&_img]:shadow-card;
+  @apply tablet:[&_img]:w-3/5 tablet:[&_img]:max-w-[250px] phone:[&_img]:w-[70%];
+}
+
+.about-content {
+  @apply flex-1 text-slate-500;
+}
+
+.about-heading {
+  @apply mb-4 text-[1.8rem] text-slate-500 tablet:text-[1.5rem];
+  @apply [text-shadow:2px_2px_4px_color-mix(in_srgb,var(--color-sage-400)_30%,transparent)];
+}
+
+.about-text {
+  @apply text-[1.1rem] leading-[1.8] tablet:text-[1rem];
+}

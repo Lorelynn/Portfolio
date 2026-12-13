@@ -1,0 +1,5 @@
+@reference "../../styles/global.css";
+
+.footer {
+  @apply bg-neutral-800 py-12 text-center text-white;
+}

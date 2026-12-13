@@ -1,0 +1,17 @@
+@reference "../../styles/global.css";
+
+.contact-item {
+  @apply flex items-center gap-6 p-6 tablet:flex-col tablet:text-center phone:p-4;
+}
+
+.contact-item-title {
+  @apply mb-2 text-[1.2rem] text-neutral-800 tablet:text-[1.1rem];
+}
+
+.contact-item-value {
+  @apply text-[1rem] text-neutral-600 no-underline tablet:text-[0.95rem];
+}
+
+a.contact-item-value:hover {
+  @apply text-navy-900 underline;
+}

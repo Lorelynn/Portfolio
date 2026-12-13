@@ -1,0 +1,21 @@
+@reference "../../styles/global.css";
+
+.project-card {
+  @apply overflow-hidden;
+}
+
+.project-card-banner {
+  @apply flex h-50 items-center justify-center bg-primary-gradient text-white tablet:h-37.5 [&_svg]:size-14 tablet:[&_svg]:size-12;
+}
+
+.project-card-body {
+  @apply p-8 tablet:p-6 phone:p-4;
+}
+
+.project-card-title {
+  @apply mb-4 text-[1.3rem] text-neutral-800;
+}
+
+.project-card-description {
+  @apply mb-6 text-[0.95rem] leading-[1.6] text-neutral-600;
+}

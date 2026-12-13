@@ -1,0 +1,23 @@
+@reference "../../styles/global.css";
+
+.card-grid {
+  --grid-gap: 2rem;
+  @apply grid gap-(--grid-gap) tablet:[--grid-gap:1.5rem];
+  grid-template-columns: repeat(auto-fit, minmax(min(var(--min-item-width, 280px), 100%), 1fr));
+}
+
+.card-grid-scroll {
+  @apply flex snap-x snap-mandatory overflow-x-auto px-2 pt-6 pb-10;
+  @apply focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sage-400;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-sage-400) transparent;
+}
+
+.card-grid-scroll > * {
+  @apply snap-start;
+  flex: 0 0
+    max(
+      calc((100% - (var(--visible-count) - 1) * var(--grid-gap)) / var(--visible-count)),
+      min(var(--min-item-width, 280px), 85%)
+    );
+}

@@ -1,0 +1,47 @@
+@reference "../../styles/global.css";
+
+.header {
+  @apply fixed top-0 z-1000 w-full border-b-2 border-white/20 bg-primary-gradient py-4 backdrop-blur-[10px] transition-all;
+}
+
+.header-scrolled {
+  @apply bg-linear-135/srgb from-navy-900/95 to-sage-400/95 shadow-[0_2px_20px_rgba(0,0,0,0.1)];
+}
+
+.header-container {
+  @apply mx-auto flex max-w-[1200px] items-center justify-between px-8 phone:px-4;
+}
+
+.header-logo {
+  @apply text-[1.5rem] font-bold text-white no-underline;
+}
+
+.header-links {
+  @apply flex list-none gap-8;
+  @apply laptop:absolute laptop:top-full laptop:left-0 laptop:hidden laptop:w-full laptop:flex-col laptop:gap-0 laptop:rounded-b-[10px] laptop:bg-linear-135/srgb laptop:from-navy-900/98 laptop:to-sage-400/98 laptop:py-4 laptop:shadow-[0_5px_15px_rgba(0,0,0,0.3)];
+  @apply laptop:[&_li]:my-2 laptop:[&_li]:text-center;
+}
+
+.header-links-open {
+  @apply laptop:flex;
+}
+
+.header-link {
+  @apply relative font-medium text-white no-underline transition-colors hover:text-white/80;
+  @apply after:absolute after:-bottom-[5px] after:left-0 after:h-0.5 after:w-0 after:bg-white after:transition-[width] after:content-[''] hover:after:w-full;
+  @apply laptop:mx-4 laptop:block laptop:rounded-[5px] laptop:px-4 laptop:py-[0.8rem] laptop:after:hidden laptop:hover:bg-white/10;
+}
+
+.header-link:focus-visible,
+.header-logo:focus-visible,
+.header-toggle:focus-visible {
+  @apply outline-2 outline-offset-4 outline-white;
+}
+
+.header-actions {
+  @apply flex items-center gap-4;
+}
+
+.header-toggle {
+  @apply hidden cursor-pointer items-center justify-center border-none bg-transparent p-1 text-white laptop:flex [&_svg]:size-6;
+}
